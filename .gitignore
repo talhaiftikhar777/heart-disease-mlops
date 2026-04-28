@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+mlruns/
+*.pkl
+prometheus_data/
+grafana_data/

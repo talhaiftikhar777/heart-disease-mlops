@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/talha Iftkhar/OneDrive/Desktop/mlops-project/mlruns/615351591178535094/bceab234a8dc4fe78dea4bd4b30e2a49/artifacts
+end_time: 1776793709736
+entry_point_name: ''
+experiment_id: '615351591178535094'
+lifecycle_stage: active
+run_id: bceab234a8dc4fe78dea4bd4b30e2a49
+run_name: Reproducibility_Run_1
+run_uuid: bceab234a8dc4fe78dea4bd4b30e2a49
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776793709201
+status: 3
+tags: []
+user_id: talha Iftkhar

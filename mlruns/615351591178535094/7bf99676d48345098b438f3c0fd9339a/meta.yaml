@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/talha Iftkhar/OneDrive/Desktop/mlops-project/mlruns/615351591178535094/7bf99676d48345098b438f3c0fd9339a/artifacts
+end_time: 1776793701417
+entry_point_name: ''
+experiment_id: '615351591178535094'
+lifecycle_stage: active
+run_id: 7bf99676d48345098b438f3c0fd9339a
+run_name: Logistic_Regression
+run_uuid: 7bf99676d48345098b438f3c0fd9339a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776793688747
+status: 3
+tags: []
+user_id: talha Iftkhar

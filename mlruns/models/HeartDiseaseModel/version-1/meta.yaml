@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1776884348527
+current_stage: None
+description: ''
+last_updated_timestamp: 1776884348527
+name: HeartDiseaseModel
+run_id: 7bf99676d48345098b438f3c0fd9339a
+run_link: ''
+source: file:///C:/Users/talha Iftkhar/OneDrive/Desktop/mlops-project/mlruns/615351591178535094/7bf99676d48345098b438f3c0fd9339a/artifacts/logistic_regression_model
+status: READY
+status_message: null
+storage_location: file:///C:/Users/talha Iftkhar/OneDrive/Desktop/mlops-project/mlruns/615351591178535094/7bf99676d48345098b438f3c0fd9339a/artifacts/logistic_regression_model
+user_id: null
+version: 1
